@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Consolas", "Monaco", "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-azure-blue: #0078D4;
+  --color-azure-dark: #005A9E;
+  --color-bg-light: #F8F9FA;
+  --color-border-color: #EDEBE9;
+  --color-text-main: #323130;
+  --color-text-secondary: #605E5C;
+  --color-success: #107C10;
+  --color-warning: #D83B01;
+  --shadow-card: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-light text-text-main antialiased;
+  }
+}
+
+@layer components {
+  .prof-card {
+    @apply bg-white border border-border-color rounded-[4px] p-5 shadow-card;
+  }
+  
+  .prof-card-title {
+    @apply text-[14px] font-semibold text-text-secondary uppercase tracking-[0.5px] mb-4 border-l-[3px] border-azure-blue pl-2.5;
+  }
+
+  .prof-feedback-box {
+    @apply bg-[#F0F7FF] border-l-4 border-azure-blue p-4 italic text-[#004578] leading-relaxed;
+  }
+
+  .prof-technical-review {
+    @apply font-mono bg-[#252526] text-[#D4D4D4] p-4 rounded-[4px] text-[13px] leading-relaxed overflow-x-auto;
+  }
+
+  .prof-error-tag {
+    @apply bg-[#4B1111] text-[#FF8888] px-1.5 py-0.5 rounded-[3px] mr-2 text-[11px] font-bold uppercase;
+  }
+
+  .prof-tip-pill {
+    @apply inline-block bg-[#EDEBE9] px-2.5 py-1 rounded-full text-[11px] font-semibold text-text-main mr-1 mt-1;
+  }
+}
